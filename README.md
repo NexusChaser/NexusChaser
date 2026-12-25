@@ -20,9 +20,9 @@
 
 <!-- juegos:inicio -->
 <p align="center">
-  <a href="https://vectorframesteam.itch.io/trust-me-its-delicious"><img src="portadas/trust-me-its-delicious.png" width="32%" alt="Trust Me, It&#x27;s Delicious!"></a>
-  <a href="https://angelo-martinezg.itch.io/trazos-histricos"><img src="portadas/trazos-histricos.png" width="32%" alt="Trazos históricos"></a>
   <a href="https://adrianmq0205.itch.io/carlovs"><img src="portadas/carlovs.png" width="32%" alt="Carlo vs Carlo vs Carlo vs Carlo"></a>
+  <a href="https://vectorframesteam.itch.io/trust-me-its-delicious"><img src="portadas/trust-me-its-delicious.png" width="32%" alt="Trust Me, It&#x27;s Delicious!"></a>
+  <a href="https://nexus-chaser.itch.io/last-hope-bot"><img src="portadas/last-hope-bot.png" width="32%" alt="Last Hope Bot"></a>
 </p>
 <!-- juegos:fin -->
 
